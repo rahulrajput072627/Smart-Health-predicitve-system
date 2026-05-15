@@ -131,3 +131,4 @@ MEDIA_URL = "/media/"
 
 AUTH_USER_MODEL = "accounts.user"
 # CRISPY_TEMPLATE_PACK='bootstrap4'
+DEFAULT_AUTO_FIELD = 'django.db.models.AutoField'
